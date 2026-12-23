@@ -9,7 +9,7 @@
 <br/><br/>
 
 <!-- Quick Clickable Action Bar -->
-<a href="https://github.com/Hemankumar2501"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-github-dark.svg" /><img src="./assets/btn-github.svg" height="40" alt="GitHub" /></picture></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/hemankumar-c-264b0429b"><img src="./assets/btn-linkedin.svg" height="40" alt="LinkedIn" /></a>&nbsp;&nbsp;<a href="mailto:hemankumar.chandrasekar@gmail.com"><img src="./assets/btn-email.svg" height="40" alt="Email Me" /></a>&nbsp;&nbsp;<a href="https://github.com/Hemankumar2501/Portfolio"><img src="./assets/btn-portfolio.svg" height="40" alt="Portfolio" /></a>&nbsp;&nbsp;<a href="https://github.com/Hemankumar2501?tab=repositories"><img src="./assets/btn-repos.svg" height="40" alt="All 14 Repos" /></a>
+<a href="https://github.com/Hemankumar2501"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-github-dark.svg" /><img src="./assets/btn-github.svg" height="40" alt="GitHub" /></picture></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/hemankumar-c-264b0429b"><img src="./assets/btn-linkedin.svg" height="40" alt="LinkedIn" /></a>&nbsp;&nbsp;<a href="mailto:hemankumar.chandrasekar@gmail.com"><img src="./assets/btn-email.svg" height="40" alt="Email Me" /></a>&nbsp;&nbsp;<a href="https://portfolio-beryl-ten-u5lqmfgxel.vercel.app/"><img src="./assets/btn-portfolio.svg" height="40" alt="Portfolio" /></a>&nbsp;&nbsp;<a href="https://github.com/Hemankumar2501?tab=repositories"><img src="./assets/btn-repos.svg" height="40" alt="All 14 Repos" /></a>
 
 <br/><br/>
 
