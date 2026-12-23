@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="158" height="44" viewBox="0 0 158 44" role="img" aria-label="All 14 Repos">
+  <title>All 14 Repos</title>
+  <defs>
+    <style>
+      .mono { font-family: 'Consolas', 'Liberation Mono', 'DejaVu Sans Mono', 'Courier New', monospace; }
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
+    </style>
+  </defs>
+<rect x="6" y="6" width="151" height="37" fill="#141414"/>
+<rect x="2" y="2" width="151" height="37" fill="#FFFFFF" stroke="#141414" stroke-width="2"/>
+<text x="77.5" y="25.0" text-anchor="middle" class="mono" font-size="12.5" font-weight="800" fill="#141414">All 14 Repos</text>
+</svg>

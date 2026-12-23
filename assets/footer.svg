@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1160" height="88" viewBox="0 0 1160 88" role="img" aria-label="Footer banner">
+  <title>Footer banner</title>
+  <defs>
+    <style>
+      .mono { font-family: 'Consolas', 'Liberation Mono', 'DejaVu Sans Mono', 'Courier New', monospace; }
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
+    </style>
+  </defs>
+<rect x="9" y="9" width="1148" height="76" fill="#141414"/>
+<rect x="4" y="4" width="1148" height="76" fill="#A8D5BA" stroke="#141414" stroke-width="2.4"/>
+<text x="580.0" y="38" text-anchor="middle" class="mono" font-size="16" font-weight="800" fill="#141414">&quot;Turning Ideas into Intelligence, and Intelligence into Impact.&quot;</text>
+<text x="580.0" y="60" text-anchor="middle" class="sans" font-size="11.8" font-weight="700" fill="#1F2E24">BUILDING  ·  LEARNING  ·  INNOVATING  ·  HEMANKUMAR C (@Hemankumar2501)</text>
+</svg>
